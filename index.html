@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puryi Taxi</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+
+    <!-- ================= TOP BAR ================= -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <i class="fa-solid fa-location-dot"></i>
+                    Raya Road, Lohaban, Uttar Pradesh 281204
+                </div>
+                <div class="col-md-4 text-md-end">
+                    <i class="fa-solid fa-phone"></i> +91-7300532278
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar navbar-expand-lg main-navbar" id="navbar">
+        <div class="container-fluid">
+
+            <!-- Logo -->
+            <a class="navbar-brand" href="#">
+                <span>Puryi</span> <span>Taxi</span>
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse justify-content-end" id="menu">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#taxi">Taxi Service</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#why">Why Choose Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact Us</a></li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="home">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6 hero-content">
+                    <span class="badge">Premium Taxi Service</span>
+
+                    <h1>
+                        Outstation <br>
+                        <span>Car Rental</span>
+                    </h1>
+
+                    <p>
+                        Book comfortable and affordable outstation taxis with professional
+                        drivers. Safe, reliable, and on-time service guaranteed.
+                    </p>
+
+                    <a href="#" class="btn-book">
+                        Book Now <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- RIGHT FORM -->
+                <div class="col-lg-6">
+                    <div class="booking-card">
+                        <h4>Get Instant Quote</h4>
+                        <p>Customize your taxi trip easily</p>
+
+                        <form>
+                            <input type="text" placeholder="Pick From">
+                            <input type="text" placeholder="Travelling To">
+                            <input type="date">
+                            <input type="tel" placeholder="Phone Number">
+                            <input type="number" placeholder="No. of Passengers">
+                            <button type="submit">Enquire Now</button>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-6 about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2>
+                        Trusted Cab Services in <br>
+                        <span>Mathura – Vrindavan</span>
+                    </h2>
+
+                    <ul class="about-list">
+                        <li><i class="fa-solid fa-check"></i> Online Booking</li>
+                        <li><i class="fa-solid fa-check"></i> Transparent Pricing</li>
+                        <li><i class="fa-solid fa-check"></i> User-Friendly Interface</li>
+                        <li><i class="fa-solid fa-check"></i> Flexible Rental Periods</li>
+                        <li><i class="fa-solid fa-check"></i> Exceptional Customer Support</li>
+                    </ul>
+                </div>
+
+                <!-- RIGHT FEATURES -->
+                <div class="col-lg-6">
+                    <div class="feature-box delay-1">
+                        <div class="icon">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h5>All-Inclusive Fixed Pricing</h5>
+                            <p>
+                                Clear, transparent pricing with no hidden charges for complete peace of mind.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature-box delay-2">
+                        <div class="icon">
+                            <i class="fa-solid fa-clock"></i>
+                        </div>
+                        <div>
+                            <h5>24/7 Availability</h5>
+                            <p>
+                                Round-the-clock cab services to support your travel needs anytime.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="feature-box delay-3">
+                        <div class="icon">
+                            <i class="fa-solid fa-car"></i>
+                        </div>
+                        <div>
+                            <h5>Diverse Service Options</h5>
+                            <p>
+                                Outstation trips, airport transfers, corporate travel, and more.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+
+    <section class="premium-features">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-badge">Why Choose Puryi Taxi</span>
+                <h2 class="section-heading">
+                    Experience <span>Luxury, Speed</span> & Reliability
+                </h2>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- Card -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="neo-card">
+                        <div class="neo-icon green">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <h4>Instant Booking</h4>
+                        <p>
+                            Smart booking system that lets you reserve your ride
+                            instantly with zero hassle.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="neo-card delay-1">
+                        <div class="neo-icon red">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </div>
+                        <h4>Wide Pickup Network</h4>
+                        <p>
+                            Multiple pickup locations across cities to give you
+                            maximum flexibility.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Card -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="neo-card delay-2">
+                        <div class="neo-icon blue">
+                            <i class="fa-solid fa-heart"></i>
+                        </div>
+                        <h4>Trusted by Customers</h4>
+                        <p>
+                            Hundreds of satisfied customers rely on our safe,
+                            comfortable, and punctual service.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Floating Shapes -->
+        <span class="float-shape shape-1"></span>
+        <span class="float-shape shape-2"></span>
+    </section>
+
+    <section class="taxi-section" id="taxi">
+        <div class="container">
+
+            <!-- HEADER -->
+            <div class="section-header">
+                <h2>Taxi Service in <span>Mathura – Vrindavan</span></h2>
+                <p>
+                    Experience seamless transportation with fixed pricing, instant
+                    quotations and 24/7 availability for a hassle-free journey.
+                </p>
+            </div>
+
+            <!-- SLIDER WRAPPER -->
+            <div class="taxi-slider">
+                <div class="taxi-track">
+
+                    <!-- CARD 1 -->
+                    <div class="taxi-card">
+                        <img src="https://purvitaxiservice.com/assets/img/cars/maruti-wagon-r.jpg">
+                        <h4>Wagon-R / Santro</h4>
+                        <div class="taxi-info">
+                            <span>₹ 09 / KM</span>
+                            <span>👥 04</span>
+                        </div>
+                        <div class="actions">
+                            <a class="btn whatsapp">WhatsApp</a>
+                            <a class="btn enquiry">Enquiry</a>
+                            <a class="btn call">Call Now</a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 2 -->
+                    <div class="taxi-card">
+                        <img src="https://purvitaxiservice.com/assets/img/cars/dzire.jpg">
+                        <h4>Dzire / Etios / Xcent</h4>
+                        <div class="taxi-info">
+                            <span>₹ 10 / KM</span>
+                            <span>👥 04</span>
+                        </div>
+                        <div class="actions">
+                            <a class="btn whatsapp">WhatsApp</a>
+                            <a class="btn enquiry">Enquiry</a>
+                            <a class="btn call">Call Now</a>
+                        </div>
+                    </div>
+
+                    <!-- CARD 3 -->
+                    <div class="taxi-card">
+                        <img src="https://purvitaxiservice.com/assets/img/cars/new-ertiga.jpg">
+                        <h4>Maruti Ertiga</h4>
+                        <div class="taxi-info">
+                            <span>₹ 14 / KM</span>
+                            <span>👥 06</span>
+                        </div>
+                        <div class="actions">
+                            <a class="btn whatsapp">WhatsApp</a>
+                            <a class="btn enquiry">Enquiry</a>
+                            <a class="btn call">Call Now</a>
+                        </div>
+                    </div>
+                    <div class="taxi-card">
+                        <img src="https://purvitaxiservice.com/assets/img/cars/Toyota-Innova.jpg" alt="ToyotaInnova">
+
+                        <h4>Toyota Innova</h4>
+
+                        <div class="taxi-info">
+                            <span>₹ 16 / Per KM</span>
+                            <span>👥 06</span>
+                        </div>
+
+                        <div class="actions">
+                            <a class="btn whatsapp">WhatsApp</a>
+                            <a class="btn enquiry">Enquiry</a>
+                            <a class="btn call">Call Now</a>
+                        </div>
+
+                    </div>
+                    <div class="taxi-card">
+                        <img src="https://purvitaxiservice.com/assets/img/cars/toyotainnova.jpg" alt="InnovaCrysta">
+
+                        <h4>Innova Crysta</h4>
+
+                        <div class="taxi-info">
+                            <span>₹ 18 / Per KM</span>
+                            <span>👥
+                                7+1</span>
+                        </div>
+
+                        <div class="actions">
+                            <a class="btn whatsapp">WhatsApp</a>
+                            <a class="btn enquiry">Enquiry</a>
+                            <a class="btn call">Call Now</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+    </section>
+
+
+    <section class="nature-section">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+
+                <!-- LEFT CONTENT -->
+                <div class="col-lg-7 left-content">
+                    <h2>
+                        A Step With <span>Purvi Taxi Service</span> Taxi <br />
+                        Friendly <span class="highlight">Nature!</span>
+                    </h2>
+
+                    <p class="intro">
+                        Experience our taxi service's friendly nature. Our drivers are
+                        courteous, ensuring a warm and welcoming experience, making every
+                        ride friendly and enjoyable.
+                    </p>
+
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <h4><span>01.</span> Diverse Offerings</h4>
+                            <p>Outstation trips, airport transfers & more.</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <h4><span>02.</span> Reliable & Efficient</h4>
+                            <p>Prompt service with complete reliability.</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <h4><span>03.</span> Instant Quotations</h4>
+                            <p>Quick pricing for better decision making.</p>
+                        </div>
+
+                        <div class="feature-item">
+                            <h4><span>04.</span> Trusted Fleet</h4>
+                            <p>Safe, clean & well-maintained vehicles.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT IMAGE ONLY -->
+                <div class="col-lg-5 image-wrapper">
+                    <img src="https://purvitaxiservice.com/assets/img/1.jpg" alt="Taxi Service" class="nature-image" />
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="why-choose" id="why">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose Us?</h2>
+                <p>
+                    Dramatically plagiarize cost effective products and impactful action items.
+                    Credibly impactful sources before frictionless.
+                </p>
+            </div>
+
+            <div class="choose-grid">
+                <!-- Card 1 -->
+                <div class="choose-card">
+                    <div class="icon-box">
+                        💡
+                    </div>
+                    <h4>Expert Knowledge</h4>
+                    <p>
+                        Our team consists of seasoned travel experts with in-depth knowledge of
+                        destinations, ensuring you experience the best each location has to offer.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="choose-card">
+                    <div class="icon-box">
+                        ⚙️
+                    </div>
+                    <h4>Exceptional Customer Service</h4>
+                    <p>
+                        From the moment you contact us to the end of your trip, we offer dedicated
+                        and friendly support, making sure all your questions are addressed.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="choose-card">
+                    <div class="icon-box">
+                        🛡️
+                    </div>
+                    <h4>Safety and Security</h4>
+                    <p>
+                        Your safety is our top priority. We provide reliable support and assistance
+                        throughout your journey, giving you peace of mind while you explore.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="We-offer">
+        <div class="bg-shape-1"></div>
+        <div class="bg-shape-2"></div>
+        <div class="dots-accent"></div>
+        <div class="circle-accent"></div>
+
+        <div class="container position-relative" style="z-index: 5;">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <div class="badge-custom">
+                        <span class="we-text">We</span> <span class="offer-text">offer</span>
+                        <div class="offer-underline"></div>
+                    </div>
+
+                    <h1 class="hero-title">
+                        Purvi Taxi Service <br>
+                        <span class="sub-title">Taxi Service</span>
+                    </h1>
+
+                    <p class="hero-para">
+                        Book a ride effortlessly, receive instant confirmations with trip details, and enjoy reliable
+                        24/7 service. Our experienced drivers and transparent pricing ensure a stress-free journey for
+                        airport transfers, outstation trips, and more.
+                    </p>
+
+                    <div class="cta-wrapper">
+                        <a href="#" class="btn-book">
+                            Book Now <i class="fas fa-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 text-center">
+                    <div class="image-container">
+                        <img src="https://pngimg.com/uploads/mercedes/mercedes_PNG80135.png" alt="Mercedes Taxi"
+                            class="img-fluid floating-car">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="text-center" data-aos="fade-up">
+                <h2 class="section-title">
+                    <span>How We Work</span>
+                    How Purvi Taxi Works in 3 Simple Steps
+                </h2>
+            </div>
+
+            <div class="row g-4 steps-container">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="step-card">
+                        <div class="step-number">01</div>
+                        <div class="icon-box">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>Booking</h3>
+                        <p>Easily book a taxi through our user-friendly platform. Just provide your location,
+                            destination, and preferred pickup time.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="step-card">
+                        <div class="step-number">02</div>
+                        <div class="icon-box">
+                            <i class="fas fa-check-circle"></i>
+                        </div>
+                        <h3>Confirmation</h3>
+                        <p>Receive instant confirmation with full trip details, including driver profile, vehicle info,
+                            and live estimated arrival time.</p>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="step-card">
+                        <div class="step-number">03</div>
+                        <div class="icon-box">
+                            <i class="fas fa-car-side"></i>
+                        </div>
+                        <h3>Travel</h3>
+                        <p>Enjoy a seamless and comfortable journey with our professional drivers. Sit back, relax, and
+                            reach your destination safely.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="booking-steps">
+        <div class="container">
+
+            <div class="steps-header">
+                <h2>How To Book a <span>Self-Drive Car Online</span></h2>
+                <p>Book a car online in Mathura – Vrindavan in 4 simple steps.</p>
+            </div>
+
+            <div class="steps-wrapper">
+
+                <!-- STEP 1 -->
+                <div class="step-item">
+                    <div class="step-icon green">
+                        🚗
+                    </div>
+                    <h3>01</h3>
+                    <p>Select City & Travel Dates</p>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="step-item">
+                    <div class="step-icon blue">
+                        🛠️
+                    </div>
+                    <h3>02</h3>
+                    <p>Choose Car & Delivery Mode</p>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="step-item">
+                    <div class="step-icon pink">
+                        📋
+                    </div>
+                    <h3>03</h3>
+                    <p>Verify Yourself</p>
+                </div>
+
+                <!-- STEP 4 -->
+                <div class="step-item">
+                    <div class="step-icon yellow">
+                        💳
+                    </div>
+                    <h3>04</h3>
+                    <p>Make Payment</p>
+                </div>
+
+                <!-- CURVED LINE -->
+                <div class="curve-line"></div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="booking-contact-section" id="contact">
+        <div class="container">
+            <div class="row g-4">
+
+                <div class="col-lg-8">
+                    <div class="form-card shadow-sm">
+                        <h2 class="form-title">Need Help? Send Message</h2>
+                        <p class="form-subtitle">For assistance or inquiries, please feel free to reach out. We're here
+                            to help and provide the information you need.</p>
+
+                        <form action="#" class="mt-4">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Pick From</label>
+                                    <input type="text" class="form-control" placeholder="Pick From">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Travell To</label>
+                                    <input type="text" class="form-control" placeholder="Travell To">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">From Date</label>
+                                    <input type="date" class="form-control">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" placeholder="Phone Number">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">No. Of Passengers?</label>
+                                    <input type="number" class="form-control" placeholder="No. Of Passengers?">
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn-submit">Get in Touch</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="details-card shadow-sm">
+                        <h3 class="details-title">Contact Details</h3>
+                        <div class="address-box mb-4">
+                            <strong>Office Address:</strong>
+                            <p>Raya road, Lohaban, Mathura, Uttar Pradesh 281204</p>
+                        </div>
+
+                        <hr class="divider">
+
+                        <div class="contact-item d-flex align-items-center">
+                            <div class="icon-circle">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="ms-3">
+                                <small class="text-muted d-block">Emergency Call:</small>
+                                <span class="contact-text">+91 7300532278</span>
+                            </div>
+                        </div>
+
+                        <div class="contact-item d-flex align-items-center mt-4">
+                            <div class="icon-circle">
+                                <i class="far fa-envelope"></i>
+                            </div>
+                            <div class="ms-3">
+                                <small class="text-muted d-block">General communication</small>
+                                <span class="contact-text">sharmamithun48010@gmail.com</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="footer-brand">
+                        <h2 class="brand-text">Purvi <span>Taxi</span></h2>
+                        <p class="brand-description">
+                            Providing reliable, safe, and comfortable taxi services across Mathura and beyond. Your
+                            journey is our priority, 24/7.
+                        </p>
+                        <div class="social-links">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-whatsapp"></i></a>
+                            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Services</a></li>
+                        <li><a href="#">Booking</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="footer-title">Services</h5>
+                    <ul class="footer-links">
+                        <li><a href="#">Airport Transfer</a></li>
+                        <li><a href="#">Outstation Trip</a></li>
+                        <li><a href="#">Local Rental</a></li>
+                        <li><a href="#">Corporate Travel</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="footer-title">Stay Updated</h5>
+                    <p class="brand-description">Subscribe to get the latest offers and travel updates.</p>
+                    <div class="newsletter-form">
+                        <input type="email" placeholder="Your Email">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="row align-items-center pb-4">
+                <div class="col-md-6">
+                    <p class="copyright-text">© 2025 Purvi Taxi Service. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <ul class="footer-bottom-links">
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- ================= Java SCRIPT ================= -->
+    <script src="./main/index.js">
+
+    </script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+
+</html>
